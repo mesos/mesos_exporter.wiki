@@ -2,10 +2,10 @@ Go dependencies are managed using [govendor](https://github.com/kardianos/govend
 
 ```sh
 mkdir -p /tmp/some/gopath/src
-cd /tmp/some/gopath/src
 export GOPATH=/tmp/some/gopath
 go get -u github.com/kardianos/govendor
 
+cd /tmp/some/gopath/src
 git clone https://github.com/mesosphere/mesos_exporter
 cd mesos_exporter
 $GOPATH/bin/govendor list
